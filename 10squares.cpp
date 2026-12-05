@@ -1,0 +1,13 @@
+#include<simplecpp>
+main_program{
+turtleSim();
+repeat(10){
+repeat(4){
+forward(5);
+left(90);}
+penUp();
+forward(10);
+penDown();
+}
+wait(10);
+}

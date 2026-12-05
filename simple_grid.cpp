@@ -1,0 +1,15 @@
+#include<simplecpp>
+main_program{
+turtleSim();
+repeat(4){
+forward(150);
+penUp();
+right(180);
+forward(50);
+right(90);
+forward(50);
+right(180);
+penDown();
+}
+wait(10);
+}
