@@ -1,2 +1,0 @@
-#!/bin/sh -x
-g++ $@ -Wall -I/Users/nishar/Desktop/simplecpp/include -I/opt/X11/include -L/opt/X11/lib -lX11 -std=c++11

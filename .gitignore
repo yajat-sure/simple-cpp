@@ -1,0 +1,24 @@
+.DS_Store
+*.out
+a.out
+*.o
+
+# SimpleCPP framework - keep locally, don't publish
+
+include/
+
+lib/
+
+src/
+
+iitb/
+
+configure.sh
+
+makes++
+
+s++
+
+README.txt
+
+revisionHistory.txt
